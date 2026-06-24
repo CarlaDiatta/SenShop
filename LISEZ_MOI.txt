@@ -1,0 +1,31 @@
+========================================
+  SENSHOP BOUTIQUE - Guide d'installation
+========================================
+
+ÉTAPES D'INSTALLATION :
+------------------------
+
+1. Installe XAMPP sur ton PC (apachefriends.org)
+
+2. Lance XAMPP et démarre Apache + MySQL
+
+3. Copie le dossier "senshop" dans :
+   C:\xampp\htdocs\senshop
+
+4. Ouvre ton navigateur et va sur :
+   http://localhost/phpmyadmin
+
+5. Clique sur "Nouvelle base de données"
+   → Importe le fichier senshop.sql
+   (Onglet Importer → Choisir fichier → senshop.sql)
+
+6. Va sur : http://localhost/senshop
+
+PAGES DU SITE :
+---------------
+- index.php      → Page d'accueil
+- catalogue.php  → Tous les produits
+- commande.php   → Formulaire de commande
+- admin.php      → Voir les commandes reçues
+
+BON COURAGE ! - SenShop Boutique 🛍️
